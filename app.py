@@ -93,7 +93,7 @@ for m in st.session_state.messages:
         else:
             st.markdown(m["content"])
 
-if prompt := st.chat_input("Ask in English or Chinese…", max_chars=MAX_QUESTION_CHARS):
+if prompt := st.chat_input("", max_chars=MAX_QUESTION_CHARS):
     ok, why = _allowed()
     if not ok:
         st.warning(why)
